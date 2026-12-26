@@ -1,7 +1,7 @@
 """Builds the Kettle pages. python3 tools/build.py"""
 import json,os,html
 os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)),'..'))
-V=1; URL='https://kettlelb.vercel.app/'; WAH='https://wa.me/96171539204'
+V=2; URL='https://kettlelb.vercel.app/'; WAH='https://wa.me/96171539204'
 q=lambda s:html.escape(s,quote=True)
 T=lambda en,ar:f'data-en="{q(en)}" data-ar="{q(ar)}">{en}'
 S=lambda d,w=2:f'<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="{w}" stroke-linejoin="round" stroke-linecap="round" d="{d}"/></svg>'
